@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "982845682539",
+    "project_id": "flutterdb-2b587",
+    "storage_bucket": "flutterdb-2b587.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:982845682539:android:7b755126415f4ab469d22e",
+        "android_client_info": {
+          "package_name": "com.example.mydatabase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC3OAsFVRxuY88xpLmqXt-cG2J0wTV33b8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
