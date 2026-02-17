@@ -1,0 +1,82 @@
+{
+  "project_info": {
+    "project_number": "843218674964",
+    "project_id": "cityguide-5a04b",
+    "storage_bucket": "cityguide-5a04b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:843218674964:android:440b81eeee7ce635008e01",
+        "android_client_info": {
+          "package_name": "com.example.google_facebook_twitter_login"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "843218674964-squdep25q7958i488k0hpqil8e710494.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDdus2AlpHx0MgJ3i7xdn6sfS0X6HGLjqI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "843218674964-squdep25q7958i488k0hpqil8e710494.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "843218674964-sj357sa9bd3vf690c4agn9qits7un6s2.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.googleFacebookTwitterLogin"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:843218674964:android:79f9d646a52d38ad008e01",
+        "android_client_info": {
+          "package_name": "com.example.myapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "843218674964-squdep25q7958i488k0hpqil8e710494.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDdus2AlpHx0MgJ3i7xdn6sfS0X6HGLjqI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "843218674964-squdep25q7958i488k0hpqil8e710494.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "843218674964-sj357sa9bd3vf690c4agn9qits7un6s2.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.googleFacebookTwitterLogin"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
